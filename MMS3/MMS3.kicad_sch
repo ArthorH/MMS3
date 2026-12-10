@@ -2320,6 +2320,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 168.91) (xy 201.93 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afbbc393-56f6-4bb0-85e9-4e154c72bc2b")
+	)
+	(wire
+		(pts
 			(xy 101.6 254) (xy 92.71 254)
 		)
 		(stroke
@@ -2417,6 +2427,16 @@
 			(type default)
 		)
 		(uuid "dc09d990-2641-425b-9ac0-6b18eccf17ed")
+	)
+	(wire
+		(pts
+			(xy 204.47 168.91) (xy 204.47 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd8db330-5f37-4ee9-9b81-07e93503e780")
 	)
 	(wire
 		(pts
@@ -20091,6 +20111,26 @@
 				(justify right)
 			)
 		)
+		(pin "GI1" input
+			(at 201.93 180.34 90)
+			(uuid "e994b304-3b34-4667-8264-34e825e91d15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GI2" input
+			(at 204.47 180.34 90)
+			(uuid "15520e53-d575-41d2-807e-09fea970e65c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "MMS3"
 				(path "/712cea22-140d-4c92-923f-f4998caf3ecd"
@@ -20494,6 +20534,26 @@
 		(pin "Chainbus_addr[0..7]" input
 			(at 217.17 168.91 270)
 			(uuid "00846f31-01eb-4ac3-a326-0cad623b8940")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GI2" input
+			(at 204.47 168.91 270)
+			(uuid "74359063-fd12-46ed-8778-2e322ada9a9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GI1" input
+			(at 201.93 168.91 270)
+			(uuid "b27de692-e5d9-41d7-9353-9aa8042c5341")
 			(effects
 				(font
 					(size 1.27 1.27)

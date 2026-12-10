@@ -8942,14 +8942,6 @@
 		(color 0 0 0 0)
 		(uuid "fa8c6dfe-d8e7-4305-b874-a0c73aa021bc")
 	)
-	(no_connect
-		(at 323.85 175.26)
-		(uuid "6f8b09d1-1c87-4477-8720-85a2df66fc64")
-	)
-	(no_connect
-		(at 280.67 182.88)
-		(uuid "e8fa8a9e-8dee-4d1a-9208-56faa434e2aa")
-	)
 	(bus_entry
 		(at 481.33 196.85)
 		(size 2.54 2.54)
@@ -9941,7 +9933,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 172.72) (xy 332.74 172.72)
+			(xy 323.85 172.72) (xy 331.47 172.72)
 		)
 		(stroke
 			(width 0)
@@ -10351,6 +10343,16 @@
 	)
 	(wire
 		(pts
+			(xy 417.83 111.76) (xy 438.15 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6540890d-e832-4806-8e2b-fd55be5fd65a")
+	)
+	(wire
+		(pts
 			(xy 243.84 287.02) (xy 246.38 287.02)
 		)
 		(stroke
@@ -10501,6 +10503,16 @@
 	)
 	(wire
 		(pts
+			(xy 266.7 182.88) (xy 283.21 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "736b5656-df3f-4916-8f5e-f92024ceb27c")
+	)
+	(wire
+		(pts
 			(xy 468.63 181.61) (xy 481.33 181.61)
 		)
 		(stroke
@@ -10638,6 +10650,16 @@
 			(type default)
 		)
 		(uuid "801a9ab5-dd59-46a6-8edd-10e471d4b44c")
+	)
+	(wire
+		(pts
+			(xy 417.83 109.22) (xy 438.15 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "816f83c0-7f50-4b50-a98b-7e56c1837885")
 	)
 	(wire
 		(pts
@@ -11261,6 +11283,16 @@
 	)
 	(wire
 		(pts
+			(xy 323.85 175.26) (xy 331.47 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1a76ae3-b0df-4b03-b3f3-e75705a12665")
+	)
+	(wire
+		(pts
 			(xy 403.86 96.52) (xy 398.78 96.52)
 		)
 		(stroke
@@ -11601,7 +11633,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 170.18) (xy 332.74 170.18)
+			(xy 323.85 170.18) (xy 331.47 170.18)
 		)
 		(stroke
 			(width 0)
@@ -11638,16 +11670,6 @@
 			(type default)
 		)
 		(uuid "deae8b7e-8d9f-4646-acc1-7b07271daba1")
-	)
-	(wire
-		(pts
-			(xy 280.67 182.88) (xy 283.21 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "decbc4e7-ae3b-46ba-9b29-83c45d9e2760")
 	)
 	(bus
 		(pts
@@ -12189,6 +12211,16 @@
 		)
 		(uuid "258e45a8-06b4-45e4-b832-3e4407160c47")
 	)
+	(label "CAN1.RX"
+		(at 331.47 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "265625f6-9cf3-4967-8b0e-9ab85756a2b2")
+	)
 	(label "Altmode6"
 		(at 331.47 208.28 0)
 		(effects
@@ -12449,16 +12481,6 @@
 		)
 		(uuid "5df3eb3e-ec5f-4529-b4cc-7046913e3a12")
 	)
-	(label "USER_LED_2"
-		(at 332.74 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5ed533c7-a184-41f9-8712-d09be95eed4e")
-	)
 	(label "Altmode7"
 		(at 246.38 284.48 0)
 		(effects
@@ -12559,6 +12581,16 @@
 		)
 		(uuid "775e908b-3f02-4b75-8309-f427e795363e")
 	)
+	(label "USER_LED_2"
+		(at 266.7 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78c3fef3-a1ff-4265-80a5-65786cbe4029")
+	)
 	(label "Altmode13"
 		(at 273.05 152.4 180)
 		(effects
@@ -12578,6 +12610,16 @@
 			(justify right bottom)
 		)
 		(uuid "7a4f9d8e-e0d8-4231-bc36-ca90eabda33f")
+	)
+	(label "Global_interrupt_2"
+		(at 331.47 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ac4f238-c743-471a-843c-40b5c2b84fbc")
 	)
 	(label "Chainbus.TX"
 		(at 303.53 279.4 180)
@@ -12648,6 +12690,16 @@
 			(justify left bottom)
 		)
 		(uuid "90c370f2-6268-416c-8f7a-5922c8b82baa")
+	)
+	(label "Global_interrupt_2"
+		(at 417.83 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "927a87eb-d131-48e2-b104-d7da4eac3c17")
 	)
 	(label "Altmode8"
 		(at 246.38 287.02 0)
@@ -12819,6 +12871,16 @@
 		)
 		(uuid "b7219393-0adb-47d3-b82e-32afc7ffc9cc")
 	)
+	(label "USER_LED_1"
+		(at 331.47 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b821d9b0-5287-416c-a487-e2b2d5fcbbea")
+	)
 	(label "CAN1.TX"
 		(at 468.63 196.85 0)
 		(effects
@@ -12919,6 +12981,16 @@
 		)
 		(uuid "c918fe90-ce15-437d-9be0-55365bafaca3")
 	)
+	(label "Global_interrupt_1"
+		(at 417.83 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ca5e71c0-db82-4878-8975-56886577f3e3")
+	)
 	(label "Altmode15"
 		(at 273.05 157.48 180)
 		(effects
@@ -12929,16 +13001,6 @@
 		)
 		(uuid "ca9229fb-5b65-41a4-8cda-3262d9ad2670")
 	)
-	(label "CAN1.TX"
-		(at 331.47 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cdce37d5-74cf-42c5-9f4b-df92a207f391")
-	)
 	(label "Altmode8"
 		(at 331.47 129.54 0)
 		(effects
@@ -12948,6 +13010,16 @@
 			(justify left bottom)
 		)
 		(uuid "cf6ed765-b540-4d44-825c-c2c4d7521fd8")
+	)
+	(label "Global_interrupt_1"
+		(at 331.47 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3b754a2-3a6e-4a68-9dc8-0297992bd546")
 	)
 	(label "SWD.SWDIO"
 		(at 184.15 298.45 180)
@@ -13079,15 +13151,15 @@
 		)
 		(uuid "ee236679-42c2-4e9c-a50a-d570f3612065")
 	)
-	(label "USER_LED_1"
-		(at 332.74 172.72 0)
+	(label "CAN1.TX"
+		(at 331.47 193.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "f37b0118-e0ed-4d11-9d21-7a9707534711")
+		(uuid "f3a3bd22-5f54-4f19-97f5-6f6a4c5fef8d")
 	)
 	(label "CAN1.RX"
 		(at 468.63 199.39 0)
@@ -13098,16 +13170,6 @@
 			(justify left bottom)
 		)
 		(uuid "f3e30c77-497d-40b2-99c3-c11c378d0b25")
-	)
-	(label "CAN1.RX"
-		(at 331.47 193.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f62ec777-aa45-4a73-bfbe-274b66da590d")
 	)
 	(label "Altmode2"
 		(at 246.38 271.78 0)
@@ -13204,6 +13266,17 @@
 		)
 		(uuid "a00a084a-ad46-40fb-944e-1a9decc07899")
 	)
+	(hierarchical_label "GI2"
+		(shape input)
+		(at 438.15 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4c71c1e-c546-4db1-af32-f235e70b4600")
+	)
 	(hierarchical_label "SWD{SWD}"
 		(shape input)
 		(at 165.1 309.88 180)
@@ -13247,6 +13320,17 @@
 			(justify left)
 		)
 		(uuid "df6178a0-4a07-4b00-bcca-929a5676ebb1")
+	)
+	(hierarchical_label "GI1"
+		(shape input)
+		(at 438.15 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6352c28-5f55-451b-8330-754de40d55bb")
 	)
 	(hierarchical_label "Chainbus{SPI}"
 		(shape input)
